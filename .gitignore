@@ -26,3 +26,6 @@ build-storybook.log
 junit.xml
 test-results.json
 *.0x
+
+# Local state of the day-trader Claude skills (.claude/skills/trader-*)
+/trader/
